@@ -1,0 +1,101 @@
+School Name,Suburb,State,Postcode,School Sector,School Type,Geolocation,ICSEA,Total Enrolments,Indigenous Enrolments (%),Language Background Other Than English - Yes (%),Teaching Staff,Full Time Equivalent Teaching Staff,Bottom SEA Quarter (%),Email
+Wattlecreek Independent School,Yarra Junction,VIC,4558,Independent,Secondary,Major Cities,1067,332,1.3,45.9,22.3,19.8,17.7,admin000@school-demo.example
+Echuca West Education Campus,Redcliffe Heights,NSW,6014,Government,Primary,Major Cities,920,480,11.4,24.7,32.5,28.0,49.4,admin001@school-demo.example
+Cobargo School,Tarneit North,NSW,3016,Government,Primary,Inner Regional,940,405,4.1,16.4,31.0,29.3,33.9,admin002@school-demo.example
+Maranoa School,Quailton,NT,2391,Independent,Secondary,Major Cities,805,239,87.9,24.7,16.9,15.2,46.2,admin003@school-demo.example
+Cedarvale Primary School,Glenwood,WA,7581,Catholic,Primary,Major Cities,1066,405,1.0,26.8,32.5,30.3,12.6,admin004@school-demo.example
+Karratha Education Campus,Maitland West,SA,5242,Catholic,Primary,Major Cities,1036,487,0.4,32.7,42.7,40.2,14.1,admin005@school-demo.example
+Pinegrove Primary School,Brookvale,NSW,6029,Independent,Primary,Inner Regional,1009,79,22.4,6.4,8.5,7.6,26.6,admin006@school-demo.example
+Coolibah District High School,Redcliffe Heights,NSW,5457,Government,Primary,Major Cities,1003,283,3.7,24.7,21.1,19.0,12.2,admin007@school-demo.example
+Goldfields Education Campus,Quailton,WA,6496,Government,Special,Major Cities,949,137,26.9,56.3,2.3,2.1,52.9,admin008@school-demo.example
+Pinegrove District High School,Oakridge,WA,7759,Government,Secondary,Inner Regional,971,876,8.2,14.1,62.6,55.1,28.5,admin009@school-demo.example
+Tanami Community School,Westbrook,VIC,6499,Catholic,Secondary,Inner Regional,1037,50,1.2,8.8,6.6,5.8,28.1,admin010@school-demo.example
+Tanami District High School,Brookvale,SA,6493,Catholic,Secondary,Major Cities,1059,523,1.4,20.7,43.0,40.2,29.8,admin011@school-demo.example
+Northbrook Primary School,Karratha South,VIC,2815,Catholic,Secondary,Outer Regional,941,246,13.9,7.5,18.6,18.0,50.4,admin012@school-demo.example
+Northbrook Community School,Zillmere,NSW,7854,Government,Secondary,Major Cities,966,628,17.2,44.5,44.6,43.5,28.0,admin013@school-demo.example
+Eaglehawk Education Campus,Glenwood,SA,4455,Independent,Primary,Major Cities,959,193,7.1,52.7,12.4,10.8,39.5,admin014@school-demo.example
+Coolibah District High School,Parkridge,TAS,7173,Government,Primary,Inner Regional,1018,494,5.3,0.0,30.8,26.6,22.4,admin015@school-demo.example
+Karratha Christian College,Oakridge,QLD,3664,Government,Combined,Major Cities,946,559,21.9,68.3,37.7,32.7,19.7,admin016@school-demo.example
+Yarralin Christian College,Valley View,NSW,7869,Government,Primary,Major Cities,996,862,17.0,8.5,67.1,59.2,45.6,admin017@school-demo.example
+Karratha District High School,Westbrook,ACT,7878,Government,Primary,Inner Regional,1088,325,14.9,5.7,24.8,21.1,21.2,admin018@school-demo.example
+Tindal Secondary College,Zillmere,NT,4896,Independent,Secondary,Inner Regional,839,382,77.0,11.1,30.7,29.4,32.4,admin019@school-demo.example
+Cedarvale Primary School,Glenwood,QLD,7073,Government,Secondary,Major Cities,963,781,2.1,44.0,55.5,51.1,53.8,admin020@school-demo.example
+Halls Park Primary School,Highton,NSW,6171,Government,Combined,Major Cities,967,647,4.1,47.7,39.5,36.1,14.8,admin021@school-demo.example
+Eaglehawk Education Campus,Tarneit North,VIC,3156,Independent,Secondary,Major Cities,1013,248,7.0,6.2,18.5,18.0,24.6,admin022@school-demo.example
+Karratha Public School,Newhaven,WA,3856,Government,Secondary,Remote,812,10,53.0,5.3,3.4,3.0,46.0,admin023@school-demo.example
+Galway District High School,Newhaven,SA,3384,Government,Combined,Major Cities,1104,195,3.7,51.6,11.8,10.4,0.0,admin024@school-demo.example
+Galway Independent School,Yarra Junction,WA,5486,Catholic,Primary,Major Cities,965,50,5.2,47.0,3.1,2.9,36.9,admin025@school-demo.example
+Karratha Independent School,Highton,ACT,7320,Catholic,Primary,Inner Regional,954,565,21.7,0.7,36.3,32.1,27.9,
+Coolibah Primary School,Eastfield,VIC,2510,Catholic,Secondary,Major Cities,1058,744,14.4,25.6,48.0,46.9,40.4,admin027@school-demo.example
+Riverbend School,Maitland West,NSW,2673,Government,Combined,Inner Regional,919,371,41.2,0.0,22.4,21.0,44.5,admin028@school-demo.example
+Galway Community School,Eastfield,VIC,6261,Catholic,Primary,Inner Regional,1082,598,25.9,16.5,43.3,40.2,22.4,admin029@school-demo.example
+Bluegum Community School,Valley View,VIC,5445,Independent,Primary,Major Cities,1066,482,9.8,25.4,31.0,28.7,16.2,admin030@school-demo.example
+Stonefield Primary School,Karratha South,QLD,4393,Government,Secondary,Major Cities,987,604,13.5,24.4,39.3,33.6,15.7,admin031@school-demo.example
+Cobargo School,Tarneit North,SA,4125,Government,Primary,Major Cities,1009,355,0.5,13.8,25.9,25.3,19.8,admin032@school-demo.example
+Karratha Education Campus,Yarra Junction,VIC,2125,Catholic,Primary,Major Cities,1044,418,9.6,15.9,25.0,22.1,28.0,admin033@school-demo.example
+Stonefield District High School,Eastfield,NSW,4362,Independent,Primary,Inner Regional,983,830,14.8,11.8,56.2,49.8,29.4,admin034@school-demo.example
+Stonefield Secondary College,Quailton,ACT,2645,Government,Primary,Major Cities,991,242,1.7,24.1,9.8,9.6,39.1,admin035@school-demo.example
+Bluegum District High School,Stonyfell,ACT,5744,Government,Secondary,Outer Regional,950,609,9.9,9.5,48.6,45.8,32.4,admin036@school-demo.example
+Bluegum Independent School,Eastfield,VIC,3570,Government,Primary,Major Cities,1135,298,1.8,30.7,21.8,20.9,9.8,admin037@school-demo.example
+Eaglehawk Independent School,Zillmere,TAS,3318,Catholic,Primary,Inner Regional,1023,568,9.1,4.0,38.5,35.9,24.4,admin038@school-demo.example
+Cedarvale Education Campus,Newhaven,WA,7742,Independent,Secondary,Major Cities,949,50,4.0,20.1,3.7,3.3,7.6,admin039@school-demo.example
+Stonefield District High School,Stonyfell,QLD,5228,Government,Combined,Inner Regional,1059,235,0.9,8.5,15.4,14.6,19.9,admin040@school-demo.example
+Cobargo School,Zillmere,QLD,3639,Government,Primary,Inner Regional,1105,579,0.1,16.3,42.4,41.3,5.4,admin041@school-demo.example
+Yarralin District High School,Brookvale,SA,6662,Independent,Primary,Inner Regional,980,165,21.2,0.0,17.4,16.5,20.1,admin042@school-demo.example
+Coolibah Community School,Maitland West,NSW,5572,Government,Primary,Inner Regional,969,511,2.0,15.4,35.8,34.7,14.4,admin043@school-demo.example
+Halls Park Primary School,Stonyfell,TAS,5495,Government,Primary,Inner Regional,1006,173,0.3,26.0,12.5,10.7,20.0,admin044@school-demo.example
+Halls Park Secondary College,Brookvale,QLD,3823,Government,Secondary,Major Cities,1087,445,5.1,29.0,29.6,25.5,11.4,admin045@school-demo.example
+Yarralin District High School,Karratha South,WA,7005,Government,Primary,Major Cities,990,572,1.7,10.6,43.0,37.1,40.8,admin046@school-demo.example
+Riverbend Community School,Redcliffe Heights,NSW,2804,Independent,Primary,Major Cities,1030,137,2.6,53.5,9.2,8.8,12.1,admin047@school-demo.example
+Tindal Independent School,Maitland West,VIC,3301,Government,Primary,Major Cities,1007,442,24.6,28.3,35.6,30.4,33.0,admin048@school-demo.example
+Wattlecreek Independent School,Maitland West,SA,5472,Independent,Primary,Major Cities,927,587,4.5,75.1,44.1,42.2,40.4,admin049@school-demo.example
+Pinegrove School,Glenwood,VIC,6150,Government,Primary,Major Cities,1026,261,1.2,22.8,14.4,12.8,43.5,
+Tanami School,Yarra Junction,QLD,2060,Independent,Secondary,Major Cities,990,480,0.4,86.2,34.0,30.4,26.8,admin051@school-demo.example
+Marrabel School,Newhaven,QLD,5152,Government,Primary,Inner Regional,1023,57,11.4,2.9,3.3,3.2,11.9,admin052@school-demo.example
+Echuca West Education Campus,Glenwood,QLD,5561,Catholic,Combined,Major Cities,1046,483,5.8,43.9,33.9,33.1,24.9,admin053@school-demo.example
+Tindal Secondary College,Brookvale,QLD,7545,Government,Primary,Major Cities,883,774,4.4,63.9,49.6,47.3,66.2,admin054@school-demo.example
+Pinegrove District High School,Karratha South,SA,5760,Government,Primary,Very Remote,713,118,67.1,4.1,3.6,3.2,65.5,admin055@school-demo.example
+Yarralin School,Quailton,NSW,6867,Government,Primary,Major Cities,1026,182,2.3,48.7,12.5,12.1,17.5,admin056@school-demo.example
+Coolibah Independent School,Glenwood,NSW,7872,Independent,Secondary,Inner Regional,976,588,7.0,3.6,40.5,39.5,30.4,admin057@school-demo.example
+Cedarvale Independent School,Glenwood,NSW,3355,Government,Secondary,Inner Regional,1047,1039,1.7,14.6,71.7,69.1,27.3,
+Tindal Primary School,Lakeshore,NSW,4383,Government,Combined,Inner Regional,1018,676,2.9,8.3,53.9,49.6,38.0,admin059@school-demo.example
+Galway District High School,Eastfield,QLD,4012,Independent,Combined,Inner Regional,1052,287,10.4,11.4,19.4,18.4,14.8,admin060@school-demo.example
+Cobargo Christian College,Highton,NSW,6579,Government,Primary,Major Cities,958,394,7.1,38.8,31.7,28.6,31.4,admin061@school-demo.example
+Riverbend Secondary College,Highton,NSW,2038,Government,Secondary,Major Cities,931,541,5.1,24.5,38.2,36.3,12.5,admin062@school-demo.example
+Riverbend Community School,Yarra Junction,QLD,3809,Catholic,Primary,Outer Regional,1029,510,5.2,5.6,41.1,36.6,41.1,admin063@school-demo.example
+Yarralin Education Campus,Yarra Junction,SA,3875,Government,Combined,Major Cities,1001,561,18.8,47.9,44.1,38.2,44.9,admin064@school-demo.example
+Stonefield Independent School,Brookvale,VIC,5496,Government,Primary,Major Cities,973,698,6.1,29.5,49.8,42.8,27.3,
+Northbrook Independent School,Stonyfell,NSW,2917,Government,Primary,Major Cities,1027,444,45.4,45.5,37.1,31.6,29.8,admin066@school-demo.example
+Maranoa Secondary College,Valley View,VIC,4054,Independent,Primary,Inner Regional,982,483,22.3,19.9,38.6,35.9,36.3,admin067@school-demo.example
+Halls Park Education Campus,Tarneit North,QLD,3927,Government,Primary,Inner Regional,995,146,5.6,12.6,15.1,14.1,58.9,admin068@school-demo.example
+Cobargo Primary School,Maitland West,SA,7844,Government,Primary,Major Cities,1045,50,0.2,18.1,3.5,3.2,20.6,admin069@school-demo.example
+Eaglehawk Community School,Redcliffe Heights,WA,2529,Catholic,Primary,Major Cities,927,950,5.8,32.9,73.2,70.5,35.2,admin070@school-demo.example
+Echuca West Secondary College,Maitland West,QLD,4938,Catholic,Primary,Inner Regional,1002,377,13.8,0.0,26.8,25.8,39.1,admin071@school-demo.example
+Wattlecreek Independent School,Brookvale,VIC,7895,Government,Combined,Major Cities,908,311,16.8,43.7,21.3,19.3,32.1,admin072@school-demo.example
+Echuca West Secondary College,Tarneit North,QLD,3316,Catholic,Primary,Major Cities,1002,969,0.6,42.6,70.5,65.3,26.2,admin073@school-demo.example
+Galway Education Campus,Redcliffe Heights,TAS,7757,Government,Primary,Major Cities,947,452,17.3,37.8,33.6,32.4,47.3,admin074@school-demo.example
+Coolibah School,Valley View,VIC,6683,Catholic,Primary,Inner Regional,877,928,44.9,6.7,66.9,62.9,41.9,admin075@school-demo.example
+Marrabel Independent School,Stonyfell,NSW,3347,Catholic,Combined,Inner Regional,1031,903,12.4,1.1,63.2,58.7,36.5,admin076@school-demo.example
+Pinegrove Christian College,Brookvale,QLD,5568,Catholic,Combined,Major Cities,1014,352,18.3,5.6,22.4,20.9,41.9,admin077@school-demo.example
+Yarralin Secondary College,Redcliffe Heights,VIC,3004,Government,Primary,Major Cities,1146,458,12.3,2.4,33.2,30.3,27.7,
+Yarralin Community School,Newhaven,SA,7539,Government,Combined,Major Cities,871,329,35.3,7.0,23.2,20.2,48.4,admin079@school-demo.example
+Northbrook School,Stonyfell,WA,4938,Government,Special,Outer Regional,924,57,48.8,11.7,3.6,3.1,47.2,admin080@school-demo.example
+Halls Park District High School,Maitland West,NSW,2145,Government,Primary,Major Cities,1004,494,15.8,40.3,30.4,27.0,34.1,admin081@school-demo.example
+Tanami Independent School,Eastfield,WA,6358,Government,Primary,Major Cities,1069,313,2.3,16.2,20.3,18.9,15.4,admin082@school-demo.example
+Tanami Education Campus,Highton,QLD,5713,Government,Primary,Inner Regional,972,355,8.5,6.6,23.6,20.8,20.6,admin083@school-demo.example
+Wattlecreek District High School,Karratha South,QLD,4334,Government,Secondary,Major Cities,1032,75,9.8,8.4,5.3,4.7,28.2,admin084@school-demo.example
+Maranoa Education Campus,Brookvale,WA,4507,Government,Primary,Major Cities,1007,261,12.9,50.8,16.7,14.8,32.6,admin085@school-demo.example
+Stonefield Community School,Quailton,WA,7435,Catholic,Primary,Major Cities,1000,50,3.1,45.2,2.0,1.9,4.2,admin086@school-demo.example
+Riverbend Secondary College,Glenwood,SA,7907,Government,Combined,Major Cities,980,592,10.1,47.0,40.8,36.8,29.2,admin087@school-demo.example
+Goldfields Independent School,Valley View,QLD,6223,Independent,Primary,Major Cities,1025,320,4.2,53.6,20.5,18.7,31.7,
+Cobargo Independent School,Oakridge,VIC,7448,Government,Primary,Major Cities,1046,208,1.4,43.3,12.8,12.5,24.6,admin089@school-demo.example
+Karratha District High School,Glenwood,WA,4139,Government,Primary,Inner Regional,1024,301,10.9,4.4,24.4,23.0,32.7,admin090@school-demo.example
+Galway Christian College,Stonyfell,VIC,2464,Government,Primary,Remote,912,183,46.1,11.2,9.5,8.5,43.8,admin091@school-demo.example
+Eaglehawk Primary School,Oakridge,NSW,5191,Government,Primary,Outer Regional,927,406,36.4,20.0,24.9,22.7,17.9,admin092@school-demo.example
+Halls Park Christian College,Redcliffe Heights,VIC,4148,Catholic,Primary,Major Cities,969,519,8.2,51.0,35.1,32.2,35.1,admin093@school-demo.example
+Eaglehawk Public School,Valley View,NSW,5291,Government,Secondary,Inner Regional,970,180,23.9,0.0,16.6,14.3,35.3,admin094@school-demo.example
+Marrabel Secondary College,Quailton,SA,4320,Catholic,Primary,Remote,862,115,50.5,2.5,7.1,6.5,43.4,admin095@school-demo.example
+Coolibah Independent School,Valley View,TAS,5468,Government,Primary,Major Cities,993,380,6.4,41.1,29.6,26.3,34.3,admin096@school-demo.example
+Echuca West Secondary College,Valley View,NSW,6183,Independent,Secondary,Major Cities,1072,250,1.6,40.9,12.7,12.0,26.7,admin097@school-demo.example
+Cedarvale Primary School,Highton,VIC,7343,Government,Secondary,Inner Regional,1047,501,9.1,0.0,35.1,32.4,32.5,admin098@school-demo.example
+Yarralin Independent School,Eastfield,SA,4634,Government,Primary,Inner Regional,945,821,10.4,19.5,66.5,63.9,39.2,admin099@school-demo.example
